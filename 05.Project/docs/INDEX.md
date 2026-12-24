@@ -38,7 +38,7 @@ Este ecosistema es una plataforma E-Commerce profesional construida con el stack
 - **Docs**: Swagger JSDoc
 
 ### Frontend (`/ecommerce-app`)
-- **Framework**: React 18+ (Vite)
+- **Framework**: React 19 (Create React App / `react-scripts`)
 - **Estado**: Zustand (Global), React Query (Server)
 - **Estilos**: Vanilla CSS (Atomic Design)
 - **Testing**: Cypress (E2E)
