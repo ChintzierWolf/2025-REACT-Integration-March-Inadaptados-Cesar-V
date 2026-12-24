@@ -112,15 +112,12 @@ npm run cypress:open
 
 ## ⚠️ Notas y Pendientes Conocidos
 
-- **Título anterior corregido:** El `README.md` previo tenía por error el nombre del repositorio `2025-React-March-Inadaptados-Cesar-V` (sin `Integration`).
-- **Archivos `.env.example` faltantes en `05.Project/`:** A diferencia de `01.Project/` y `03.Learn/ProjectLearn/`, ni `05.Project/ecommerce-api/` ni `05.Project/ecommerce-app/` cuentan con `.env.example` (los `.env` locales sí están ignorados por Git).
 - **Workflow de GitHub Actions:** `.github/workflows/test.yml` está ubicado dentro de `05.Project/` y no en la raíz del repositorio, por lo que GitHub Actions no lo disparará automáticamente desde este monorepo.
 - **Inconsistencias y residuos por revisar:**
-  - `05.Project/docs/INDEX.md` describe el frontend como **Vite**, aunque `package.json` usa **Create React App (`react-scripts 5.0.1`)** con React 19.
   - `03.Learn/ProjectLearn/ecommerce-api/src/` contiene archivos del frontend mezclados con los del backend.
   - `01.Project/ecommerce-api/` conserva `jest.config.js` y `babel.config.js` heredados aunque los scripts usan **Vitest**.
   - `02.CodeChallenge/10/` solo contiene la especificación `.md` (sin aplicación); `04` y `07` tienen archivos de reflexión vacíos (`0` bytes).
-  - Typos y artefactos residuales: carpeta `02.CodeChallenge/08/seamana_8/`, `reflecion.md`, `Setttings.jsx`, duplicado `productService.js`/`productServices.js` en `01.Project`, carpeta vacía `05.Project/docs/-p/`, `05.Project/ecommerce-api/sync_log.txt`, `05.Project/ecommerce-app/fix-ids.cjs` y `server.lock.json` rastreados dentro de `.opencode/` en subcarpetas.
+  - Typos y artefactos residuales: carpeta `02.CodeChallenge/08/seamana_8/`, `reflecion.md`, `Setttings.jsx`, duplicado `productService.js`/`productServices.js` en `01.Project`, `05.Project/ecommerce-api/sync_log.txt` y `05.Project/ecommerce-app/fix-ids.cjs`.
   - `05.Project/REPORTE_ANALISIS.md` contiene una URI de MongoDB Atlas con usuario visible (contraseña enmascarada con `***`).
 
 ---
